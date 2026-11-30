@@ -1,11 +1,11 @@
 # 给安装此 Skill 的 Agent
 
-当前版本 1.1.2。技能名 `clarify-requirements`，仓库根目录 `SKILL.md` 是完整技能，只有文字规则，不需要运行脚本。纯文字版供人直接粘贴，不必同时安装。
+当前版本 1.1.3。技能名 `xuxu-clarify-requirements`，仓库根目录 `SKILL.md` 是完整技能，只有文字规则，不需要运行脚本。纯文字版供人直接粘贴，不必同时安装。
 
 1. 阅读当前客户端的技能安装说明，优先用原生导入能力。
-2. 支持导入 ZIP 时，使用 `clarify-requirements-v1.zip`。这是保留的固定下载文件名，当前内容为 VERSION 所示版本，解压后根目录只有 SKILL.md。不要用整个仓库的源码 ZIP 代替技能包。
-3. 支持目录安装时，把 SKILL.md 放入该客户端支持的 clarify-requirements 技能目录。Codex 项目可用 `.agents/skills/clarify-requirements/SKILL.md`；其他客户端不要猜目录。
-4. 检查同名技能。用户要求更新本仓库的版本时，先备份原文件再替换；来源不明或用户自行改过的同名内容，保留并说明冲突。只操作用户选定的客户端。
+2. 支持导入 ZIP 时，使用 `xuxu-clarify-requirements.zip`。这是保留的固定下载文件名，当前内容为 VERSION 所示版本，解压后根目录只有 SKILL.md。不要用整个仓库的源码 ZIP 代替技能包。
+3. 支持目录安装时，把 SKILL.md 放入该客户端支持的 xuxu-clarify-requirements 技能目录。Codex 项目可用 `.agents/skills/xuxu-clarify-requirements/SKILL.md`；其他客户端不要猜目录。
+4. 此前安装的旧名为 `clarify-requirements`。本次是同一技能的改名迁移：先备份，安装新名，确认可调用后停用旧条目，避免重复生效。未确认归属或用户修改过的旧条目保留并报告；不要误删其他技能。检查同名技能。用户要求更新本仓库的版本时，先备份原文件再替换；来源不明或用户自行改过的同名内容，保留并说明冲突。只操作用户选定的客户端。
 5. 豆包工作更新个人技能时，使用技能管理中的“替换”重新导入 ZIP；仅改本地缓存不等于完成更新。导入后新开聊天。
 6. 按客户端要求重新加载或新开聊天，确认能识别名称并实际调用。没有看到识别或回复，不要报告安装成功。
 
